@@ -1,0 +1,6 @@
+{
+  "name": "Lights Out Trucking LLC",
+  "description": "Direct owner-operated freight hauling, dedicated lanes, and nationwide dispatch from Lights Out Trucking LLC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
