@@ -6,8 +6,8 @@ export const COMPANY_INFO = {
   rawPhone: '8262550831',
   ownerEmail: 'james@lightsouttrucking.com',
   infoEmail: 'info@lightsouttrucking.com',
-  logoSrc: '/assets/aistudio/lights-out-logo_138726b4.jpg',
-  ownerPortraitSrc: '/assets/aistudio/sce_2030aa2e.jpg',
+  logoSrc: './assets/aistudio/lights-out-logo_138726b4.jpg',
+  ownerPortraitSrc: './assets/aistudio/sce_2030aa2e.jpg',
 } as const;
 
 export type ServiceCategory = 'all' | 'dry-van' | 'flatbed' | 'expedited';
