@@ -7,11 +7,11 @@ export function LeadershipSection() {
 
   return (
     <section id="leadership" className="border-b border-white/10 bg-[#09090B] py-16 lg:py-24">
-      <div className="mx-auto max-w-[1200px] px-6">
+      <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
         <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Portrait Column */}
-          <div className="lg:col-span-5">
-            <div className="relative h-full min-h-[380px] overflow-hidden rounded-xl border border-white/10 bg-[#121317]">
+          <div className="min-w-0 lg:col-span-5">
+            <div className="relative h-full min-h-[360px] sm:min-h-[380px] overflow-hidden rounded-xl border border-white/10 bg-[#121317]">
               {!portraitError ? (
                 <>
                   <img
@@ -49,7 +49,7 @@ export function LeadershipSection() {
           </div>
 
           {/* Story & Direct Accountability Commitments */}
-          <div className="flex flex-col justify-between lg:col-span-7">
+          <div className="flex min-w-0 flex-col justify-between lg:col-span-7">
             <div>
               <p className="text-sm font-medium text-[#F97316]">Leadership &amp; Accountability</p>
               <h2 className="mt-2 font-display text-[clamp(1.75rem,3vw,2.75rem)] leading-tight font-bold uppercase tracking-tight text-[#F4F1EA] [text-wrap:balance]">

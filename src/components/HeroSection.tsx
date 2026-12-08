@@ -1,22 +1,23 @@
 import { useState } from 'react';
 import { ArrowRight, Phone, ShieldCheck } from 'lucide-react';
 import { COMPANY_INFO } from '../data/freightData';
+import { PWAInstallButton } from './PWAInstallButton';
 
 export function HeroSection() {
   const [logoError, setLogoError] = useState(false);
 
   return (
     <section id="top" className="border-b border-white/10 bg-[#09090B]">
-      <div className="mx-auto max-w-[1200px] px-6 pt-12 pb-10 lg:pt-20 lg:pb-16">
+      <div className="mx-auto max-w-[1200px] px-4 pt-10 pb-10 sm:px-6 lg:pt-20 lg:pb-16">
         <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Primary Value Proposition */}
-          <div className="flex flex-col justify-between lg:col-span-7">
+          <div className="flex min-w-0 flex-col justify-between lg:col-span-7">
             <div>
               <p className="text-sm font-medium tracking-wide text-[#E5DEC9]/80">
                 Owner-Operated Freight · Direct Dispatch · Nationwide OTR
               </p>
 
-              <h1 className="mt-4 max-w-2xl font-display text-[clamp(2.5rem,4.6vw,4.15rem)] leading-[1.04] font-bold tracking-tight uppercase text-[#F4F1EA] [text-wrap:balance]">
+              <h1 className="mt-4 max-w-2xl font-display text-[clamp(2.25rem,4.6vw,4.15rem)] leading-[1.04] font-bold tracking-tight uppercase text-[#F4F1EA] [text-wrap:balance]">
                 Freight Moved Right. Night or Day.
               </h1>
 
@@ -26,7 +27,7 @@ export function HeroSection() {
                 communication, maintained iron, and schedules kept.
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
                 <a
                   href="#dispatch"
                   className="inline-flex min-h-12 items-center gap-2.5 rounded-md bg-[#EA580C] px-6 py-3 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#DC4C06] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F97316]"
@@ -42,6 +43,8 @@ export function HeroSection() {
                   <Phone className="h-4 w-4 text-[#F97316]" aria-hidden="true" />
                   <span>{COMPANY_INFO.phoneDisplay}</span>
                 </a>
+
+                <PWAInstallButton />
               </div>
             </div>
 
@@ -54,8 +57,8 @@ export function HeroSection() {
           </div>
 
           {/* Right Column: Official Emblem Showcase */}
-          <div className="lg:col-span-5">
-            <div className="relative flex h-full min-h-[340px] items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[#000000] p-6">
+          <div className="min-w-0 lg:col-span-5">
+            <div className="relative flex h-full min-h-[300px] sm:min-h-[340px] items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[#000000] p-6">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(234,88,12,0.14)_0%,rgba(0,0,0,0)_68%)]"
@@ -82,7 +85,7 @@ export function HeroSection() {
 
         {/* Full-Width 4-Column Operations Strip */}
         <div className="mt-10 grid grid-cols-1 divide-y divide-white/10 rounded-xl border border-white/10 bg-[#121317] sm:grid-cols-2 sm:divide-y-0 sm:divide-x lg:grid-cols-4">
-          <div className="p-5">
+          <div className="min-w-0 p-5">
             <div className="text-xs font-medium text-[#9D978B]">Direct Dispatch Line</div>
             <a
               href={COMPANY_INFO.phoneHref}
@@ -92,7 +95,7 @@ export function HeroSection() {
             </a>
           </div>
 
-          <div className="p-5">
+          <div className="min-w-0 p-5">
             <div className="text-xs font-medium text-[#9D978B]">Owner &amp; Operations</div>
             <a
               href={`mailto:${COMPANY_INFO.ownerEmail}`}
@@ -102,7 +105,7 @@ export function HeroSection() {
             </a>
           </div>
 
-          <div className="p-5">
+          <div className="min-w-0 p-5">
             <div className="text-xs font-medium text-[#9D978B]">General &amp; Load Inquiries</div>
             <a
               href={`mailto:${COMPANY_INFO.infoEmail}`}
@@ -112,7 +115,7 @@ export function HeroSection() {
             </a>
           </div>
 
-          <div className="p-5">
+          <div className="min-w-0 p-5">
             <div className="text-xs font-medium text-[#9D978B]">Operating Scope</div>
             <div className="mt-1.5 text-sm font-semibold text-[#E5DEC9] tabular-nums">
               48-State OTR · Day &amp; Night

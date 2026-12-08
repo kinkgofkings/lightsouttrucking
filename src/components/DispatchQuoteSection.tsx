@@ -166,10 +166,10 @@ export function DispatchQuoteSection() {
 
   return (
     <section id="dispatch" className="bg-[#0D0E11] py-16 lg:py-24">
-      <div className="mx-auto max-w-[1200px] px-6">
+      <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Direct Dispatch Directory */}
-          <div className="lg:col-span-5">
+          <div className="min-w-0 lg:col-span-5">
             <p className="text-sm font-medium text-[#F97316]">Direct Dispatch &amp; Quotes</p>
             <h2 className="mt-2 font-display text-[clamp(1.75rem,3vw,2.75rem)] leading-tight font-bold uppercase tracking-tight text-[#F4F1EA] [text-wrap:balance]">
               Put Your Next Load on Our Schedule
@@ -279,8 +279,8 @@ export function DispatchQuoteSection() {
           </div>
 
           {/* Right Column: Interactive Quote Request Form */}
-          <div className="lg:col-span-7">
-            <div className="rounded-xl border border-white/10 bg-[#14161B] p-6 sm:p-8">
+          <div className="min-w-0 lg:col-span-7">
+            <div className="rounded-xl border border-white/10 bg-[#14161B] p-5 sm:p-8">
               {submittedQuote ? (
                 <div className="space-y-6">
                   <div className="border-b border-white/10 pb-5">
@@ -554,7 +554,7 @@ export function DispatchQuoteSection() {
                         onChange={(e) =>
                           setForm((prev) => ({ ...prev, pickupDate: e.target.value }))
                         }
-                        className="mt-1.5 min-h-11 w-full rounded-md border border-white/15 bg-[#09090B] px-3.5 py-2 font-mono text-sm text-[#F4F1EA] focus:border-[#EA580C] focus:outline-none"
+                        className="mt-1.5 min-h-11 w-full min-w-0 max-w-full appearance-none rounded-md border border-white/15 bg-[#09090B] px-3.5 py-2 font-mono text-sm text-[#F4F1EA] focus:border-[#EA580C] focus:outline-none"
                       />
                     </div>
                   </div>

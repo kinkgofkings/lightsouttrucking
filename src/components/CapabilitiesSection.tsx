@@ -12,9 +12,9 @@ export function CapabilitiesSection() {
 
   return (
     <section id="services" className="border-b border-white/10 bg-[#0D0E11] py-16 lg:py-24">
-      <div className="mx-auto max-w-[1200px] px-6">
+      <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
         <div className="flex flex-col justify-between gap-6 border-b border-white/10 pb-8 lg:flex-row lg:items-end">
-          <div className="max-w-2xl">
+          <div className="min-w-0 max-w-2xl">
             <p className="text-sm font-medium text-[#F97316]">Freight Capabilities</p>
             <h2 className="mt-2 font-display text-[clamp(1.75rem,3vw,2.75rem)] leading-tight font-bold uppercase tracking-tight text-[#F4F1EA] [text-wrap:balance]">
               Built for Shippers Who Need Freight There On Time
@@ -34,7 +34,7 @@ export function CapabilitiesSection() {
                   key={tab.id}
                   type="button"
                   role="tab"
-                  aria-selected={isActive}
+                  aria-selected={activeCategory === tab.id}
                   onClick={() => setActiveCategory(tab.id)}
                   className={`rounded-md px-3.5 py-2 text-xs font-semibold transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#EA580C] ${
                     isActive
@@ -58,7 +58,7 @@ export function CapabilitiesSection() {
             return (
               <article
                 key={service.id}
-                className={`${spanClass} flex flex-col justify-between rounded-xl border border-white/10 bg-[#14161B] p-6 sm:p-8 transition-colors duration-150 hover:border-white/20`}
+                className={`${spanClass} flex min-w-0 flex-col justify-between rounded-xl border border-white/10 bg-[#14161B] p-6 sm:p-8 transition-colors duration-150 hover:border-white/20`}
               >
                 <div>
                   <div className="text-xs font-medium text-[#9D978B]">
@@ -112,9 +112,9 @@ export function CapabilitiesSection() {
         {/* Coverage Corridor Strip */}
         <div
           id="coverage"
-          className="mt-12 grid grid-cols-1 items-center gap-8 rounded-xl border border-white/10 bg-[#121317] p-6 sm:p-8 lg:grid-cols-12"
+          className="mt-12 grid grid-cols-1 items-center gap-8 rounded-xl border border-white/10 bg-[#121317] p-5 sm:p-8 lg:grid-cols-12"
         >
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <p className="text-sm font-medium text-[#E5DEC9]">Highway &amp; Corridor Coverage</p>
             <h3 className="mt-2 font-display text-2xl font-bold uppercase tracking-tight text-[#F4F1EA]">
               Regional Turnarounds &amp; Cross-Country Corridors
@@ -146,8 +146,8 @@ export function CapabilitiesSection() {
             </div>
           </div>
 
-          <div className="lg:col-span-5">
-            <div className="rounded-lg border border-white/10 bg-[#09090B] p-5">
+          <div className="min-w-0 lg:col-span-5">
+            <div className="rounded-lg border border-white/10 bg-[#09090B] p-4 sm:p-5">
               <svg
                 viewBox="0 0 420 210"
                 className="h-auto w-full"
@@ -207,7 +207,7 @@ export function CapabilitiesSection() {
                   </g>
                 ))}
               </svg>
-              <div className="mt-3 flex items-center justify-between border-t border-white/10 pt-3 text-xs text-[#9D978B]">
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-3 text-xs text-[#9D978B]">
                 <span>Primary Interstate Corridors</span>
                 <span className="font-mono text-[#E5DEC9] tabular-nums">I-10 · I-40 · I-70 · I-80 · I-95</span>
               </div>

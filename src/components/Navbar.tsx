@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { COMPANY_INFO } from '../data/freightData';
+import { PWAInstallButton } from './PWAInstallButton';
 
 const NAV_LINKS = [
   { label: 'Services', href: '#services' },
@@ -14,10 +15,10 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-[#09090B]/95 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between gap-8 px-6">
+      <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between gap-4 px-4 sm:gap-8 sm:px-6">
         <a
           href="#top"
-          className="font-display text-lg font-bold tracking-wide uppercase text-[#F4F1EA] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EA580C]"
+          className="font-display text-base sm:text-lg font-bold tracking-wide uppercase text-[#F4F1EA] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EA580C]"
         >
           {COMPANY_INFO.name}
         </a>
@@ -55,7 +56,7 @@ export function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-white/10 bg-[#0E0F12] px-6 py-4 md:hidden">
+        <div className="border-t border-white/10 bg-[#0E0F12] px-4 py-4 sm:px-6 md:hidden">
           <nav aria-label="Mobile Navigation" className="flex flex-col gap-3">
             {NAV_LINKS.map((link) => (
               <a
@@ -67,13 +68,16 @@ export function Navbar() {
                 {link.label}
               </a>
             ))}
-            <a
-              href="#dispatch"
-              onClick={() => setMobileOpen(false)}
-              className="mt-2 inline-flex min-h-11 items-center justify-center rounded-md bg-[#EA580C] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#DC4C06]"
-            >
-              Request a Quote
-            </a>
+            <div className="mt-2 flex flex-col gap-2.5">
+              <a
+                href="#dispatch"
+                onClick={() => setMobileOpen(false)}
+                className="inline-flex min-h-11 items-center justify-center rounded-md bg-[#EA580C] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#DC4C06]"
+              >
+                Request a Quote
+              </a>
+              <PWAInstallButton variant="drawer" onActionDone={() => setMobileOpen(false)} />
+            </div>
           </nav>
         </div>
       )}

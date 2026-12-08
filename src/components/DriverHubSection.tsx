@@ -239,9 +239,9 @@ export function DriverHubSection() {
 
   return (
     <section id="driver-hub" className="border-b border-white/10 bg-[#09090B] py-16 lg:py-24">
-      <div className="mx-auto max-w-[1200px] px-6">
+      <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
         <div className="flex flex-col justify-between gap-6 border-b border-white/10 pb-8 lg:flex-row lg:items-end">
-          <div className="max-w-2xl">
+          <div className="min-w-0 max-w-2xl">
             <p className="text-sm font-medium text-[#F97316]">Driver Cab Launcher</p>
             <h2 className="mt-2 font-display text-[clamp(1.75rem,3vw,2.75rem)] leading-tight font-bold uppercase tracking-tight text-[#F4F1EA] [text-wrap:balance]">
               Quick Launch for Daily Operations Apps
@@ -421,11 +421,11 @@ export function DriverHubSection() {
                 return (
                   <article
                     key={app.id}
-                    className="flex flex-col justify-between rounded-xl border border-white/10 bg-[#14161B] p-6 transition-colors duration-150 hover:border-white/20"
+                    className="flex min-w-0 flex-col justify-between rounded-xl border border-white/10 bg-[#14161B] p-5 sm:p-6 transition-colors duration-150 hover:border-white/20"
                   >
                     <div>
-                      <div className="flex items-start justify-between gap-4">
-                        <div>
+                      <div className="flex items-start justify-between gap-3">
+                        <div className="min-w-0">
                           <div className="text-xs font-medium text-[#9D978B]">
                             {app.provider}
                             {app.customUrl ? ' · Custom Link Saved' : ''}
@@ -519,8 +519,8 @@ export function DriverHubSection() {
                       )}
                     </div>
 
-                    <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
-                      <span className="max-w-[260px] truncate font-mono text-xs text-[#9D978B]">
+                    <div className="mt-6 flex items-center justify-between gap-3 border-t border-white/10 pt-4">
+                      <span className="min-w-0 flex-1 truncate font-mono text-xs text-[#9D978B]">
                         {targetUrl.replace(/^https?:\/\//, '')}
                       </span>
 
